@@ -1,4 +1,3 @@
-# Introduction
 
 Dynamic Registration of Clients is a feature defined on the OAuth2.0 specification and extended to allow OpenID Connect parameters. This method allows the client to automatically register itself, receiving all the necessary parameters in order to integrate with the Login Service.
 
