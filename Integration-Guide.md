@@ -1,5 +1,3 @@
-# Integration Guide 
-
 The following Wiki page serves as an Integration Guide for Client Applications willing to utilize OIDC and UMA standards for Authentication and Authorization.
 
 ## Authentication
