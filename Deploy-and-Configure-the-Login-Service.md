@@ -19,6 +19,10 @@ Installed Helm v2  ([Official installation guide](https://v2.helm.sh/docs/using_
 
 Installed Minikube  (Can be achieved by following the instructions in the main [EOEPCA Repository](https://github.com/EOEPCA/eoepca))
 
+### Configuration
+
+The global values used in the definition of the charts can be modified in the [values.yaml](https://github.com/EOEPCA/um-login-service/blob/develop/charts/login-service/values.yaml) of the parent chart
+
 ### Installation
 
 In order to deploy this repository with Helm Charts is needed to navigate to the ```/charts``` path within the repo.
