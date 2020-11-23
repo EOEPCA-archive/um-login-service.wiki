@@ -16,6 +16,7 @@ Alternatively, terraform-based deployments can be achieved by following the inst
 ### Pre-requisites
 
 Installed Helm v2  ([Official installation guide](https://v2.helm.sh/docs/using_helm/))
+Installed Minikube  (Can be achieved by following the instructions in the main [EOEPCA Repository](https://github.com/EOEPCA/eoepca))
 
 ### Installation
 
