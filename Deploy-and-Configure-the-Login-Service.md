@@ -19,4 +19,3 @@ In order to deploy this repository with Helm Charts is needed to navigate to the
 run the following command specifying the name of the release:
 ```sudo helm install --name myRelease ./login-service/```
 
---------------- Work In Progress ---------------
