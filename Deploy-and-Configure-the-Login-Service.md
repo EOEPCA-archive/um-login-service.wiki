@@ -12,10 +12,15 @@ cd travis/
 Alternatively, terraform-based deployments can be achieved by following the instructions in the main [EOEPCA Repository](https://github.com/EOEPCA/eoepca).
 
 ## Deployment using Helm Charts
-###Pre-requisites
+
+### Pre-requisites
+
 Installed Helm v2
-###Installation
+
+### Installation
+
 In order to deploy this repository with Helm Charts is needed to navigate to the ```/charts``` path within the repo.
-run the following command specifying the name of the release:
+Run the following command specifying the name of the release:
+
 ```sudo helm install --name myRelease ./login-service/```
 
