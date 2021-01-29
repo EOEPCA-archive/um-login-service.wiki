@@ -7,6 +7,13 @@ For external providers a custom script is used to manage different users and pro
 ** SMTP Server Configuration
 Configuration > Organization Configuration > SMTP Server Configuration
 
+dog | bird | cat
+:-- | :--: | --:
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
+
+
 SMTP Host
 	
 
