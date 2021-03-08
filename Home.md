@@ -5,7 +5,7 @@
 * ⏬ [Client Registration](Client-Registration)
 * ⏬ [External Identity Providers](External-IDPs)
 * ⏬ [Integration Guide](Integration-Guide)
-* ⏬ [Token Type Reference](Token-Cheatsheet)
+* ⏬ [Token Type Reference](Token-Type-Reference)
 
 # Login Service Preparation
 
