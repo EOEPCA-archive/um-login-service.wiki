@@ -1,3 +1,10 @@
+* ⏬ [Getting Started](#pdp-getting-started)
+* ⏬ [Deploy and Configure the Login Service](Deploy-And-Configure-the-Login-Service)
+* ⏬ [Client Registration](Client-Registration)
+* ⏬ [External Identity Providers (this page)](External-IDPs)
+* ▶️ [Integration Guide](Integration-Guide)
+* ⏬ [Token Type Reference](Token-Cheatsheet)
+
 The following Wiki page serves as an Integration Guide for Client Applications willing to utilize OIDC and UMA standards for Authentication and Authorization.
 
 ## Authentication
