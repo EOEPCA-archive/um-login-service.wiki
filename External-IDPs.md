@@ -1,0 +1,6 @@
+* ⏬ [Getting Started](#pdp-getting-started)
+* ⏬ [Deploy and Configure the Login Service](Deploy-And-Configure-the-Login-Service)
+* ⏬ [Client Registration](Client-Registration)
+* ▶️ [External Identity Providers (this page)](External-IDPs)
+* ⏬ [Integration Guide](Integration-Guide)
+* ⏬ [Token Type Reference](Token-Cheatsheet)
