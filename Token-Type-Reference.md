@@ -1,3 +1,10 @@
+* ⏬ [Getting Started](Home)
+* ⏬ [Deploy and Configure the Login Service](Deploy-And-Configure-the-Login-Service)
+* ⏬ [Client Registration](Client-Registration)
+* ⏬ [External Identity Providers](External-IDPs)
+* ⏬ [Integration Guide (this page)](Integration-Guide)
+* ▶️ [Token Type Reference](Token-Type-Reference)
+
 The Login Service contains both an OIDC Compliant Provider and a UMA Compliant Authorization Server. Both standards build on top of the OAuth2.0 notion of _Access Tokens_. This section serves as a summary of all the potential Token Types and Formats made available to developers by the Login Service.
 
 ### Token Formats
