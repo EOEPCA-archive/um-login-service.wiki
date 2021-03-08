@@ -3,7 +3,7 @@
 * ⏬ [Client Registration](Client-Registration)
 * ⏬ [External Identity Providers](External-IDPs)
 * ▶️ [Integration Guide (this page)](Integration-Guide)
-* ⏬ [Token Type Reference](Token-Cheatsheet)
+* ⏬ [Token Type Reference](Token-Type-Reference)
 
 The following Wiki page serves as an Integration Guide for Client Applications willing to utilize OIDC and UMA standards for Authentication and Authorization.
 
