@@ -3,7 +3,7 @@
 * ⏬ [Client Registration](Client-Registration)
 * ⏬ [External Identity Providers](External-IDPs)
 * ⏬ [Integration Guide](Integration-Guide)
-* ⏬ [Token Type Reference](Token-Cheatsheet)
+* ⏬ [Token Type Reference](Token-Type-Reference)
 
 The following sections briefly describe the deployment options for the Login Service. In upcoming releases, it is expected to provide Helm Charts allowing easier deployment and configuration of a Login Service instance.
 
