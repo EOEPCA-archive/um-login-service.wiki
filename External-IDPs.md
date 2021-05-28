@@ -15,5 +15,7 @@ This feature is enabled for our current implementation, so the baseline script a
 
 Currently, the Login Service supports external authentication with:
 * GitHub
+* COIH
 
 This can be performed via the User Profile module, as defined in [Connecting to the User Profile](https://github.com/EOEPCA/um-user-profile/wiki/Connecting-to-the-User-Profile).
+The COIH External Provider must be configured in the host machine in order to connect to the COIH Client, for that there is a environtment variable that specifies coih client id and client secret values. This information can't be public.
