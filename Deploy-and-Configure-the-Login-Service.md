@@ -12,7 +12,7 @@ The following sections briefly describe the deployment options for the Login Ser
 Within this repository, it is possible to simply deploy a sample Login Service by following the steps indicated in its README.
 
 ```shell script
-cd travis/
+cd gh_actions/
 ./setupCluster.sh
 ```
 
@@ -35,5 +35,5 @@ The global values used in the definition of the charts can be modified in the [v
 In order to deploy this repository with Helm Charts is needed to navigate to the ```/charts``` path within the repo.
 Run the following command specifying the name of the release:
 
-```sudo helm install --name myRelease ./login-service/```
+```helm install --name myRelease ./login-service/```
 
