@@ -41,3 +41,6 @@ SMTP User Name | Username of the SMTP
 SMTP Password | Password for the SMTP
 Requires SSL | This checkbox enables the SSL
 SMTP Port | Port number of the SMTP server
+
+
+> ⏭️ Next step: [Integration Guide](Integration-Guide)
