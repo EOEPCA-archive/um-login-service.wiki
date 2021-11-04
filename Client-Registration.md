@@ -138,4 +138,4 @@ curl -XPOST https://<HOST>/oxauth/resv1/register -d'
 ```
 
 
-> ⏭️ Next step: [External Identity Providers](External-Identity-Providers)
+> ⏭️ Next step: [External Identity Providers](External-IDPs)
