@@ -1,7 +1,8 @@
 # Getting started ⚡️
 
-* ▶️ [Getting Started (this page)](#pdp-getting-started)
-* ⏬ [Deploy and Configure the Login Service](Deploy-And-Configure-the-Login-Service)
+* ▶️ [Getting Started (this page)](Home)
+* ▶️ [Deploy and Configure the Login Service](Deploy-And-Configure-the-Login-Service)
+* ⏬ [Chart Configuration](Chart-Configuration)
 * ⏬ [Client Registration](Client-Registration)
 * ⏬ [External Identity Providers](External-IDPs)
 * ⏬ [Integration Guide](Integration-Guide)
