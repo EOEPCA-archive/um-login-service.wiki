@@ -170,3 +170,6 @@ curl https://<redirect_user_URI>?ticket=<ticket>&client_id=<client_id>&claims_re
 The redirect_uri in this request must be specified on the client configuration. This request will result will redirect the user to another location with the response parameters parsed in the URL. One of this parameters should be a new “ticket” that can be used to request the token again, taking into account the gathered claims.
 
 In any case, with or without claims, the token endpoint can issue a 403 Forbidden response indicating that the policies in place forbid access to the resource.
+
+
+> ⏭️ Next step: [Token Type Reference](Token-Type-Reference)
