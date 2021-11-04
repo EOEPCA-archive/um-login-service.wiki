@@ -1,5 +1,5 @@
 * ⏬ [Getting Started](Home)
-* ▶️ [Deploy and Configure the Login Service (this page)](Deploy-And-Configure-the-Login-Service)
+* ▶️ [Deploy and Configure the Login Service](Deploy-And-Configure-the-Login-Service)
 * ⏬ [Client Registration](Client-Registration)
 * ⏬ [External Identity Providers](External-IDPs)
 * ⏬ [Integration Guide](Integration-Guide)
