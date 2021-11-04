@@ -38,3 +38,5 @@ Run the following command specifying the name of the release:
 
 ```helm install --name myRelease ./login-service/```
 
+
+> ⏭️ Next step: [Chart Configuration](Chart-Configuration)
