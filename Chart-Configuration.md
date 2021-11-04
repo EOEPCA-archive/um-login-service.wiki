@@ -329,4 +329,5 @@ The Nginx controller can be used as Ingress for load balancing, currently will u
 
 The Login Service instance has liveness and readiness checks specified in each sub-chart, it may need to be specified in some specifics services that takes some time to be ready such as OxAuth, OxTrust and OpenDJ.
 
+> ⏭️ Next step: [Client Registration](Client-Registration)
 
