@@ -31,6 +31,8 @@ Installed Minikube  (Can be achieved by following the instructions in the main [
 
 The global values used in the definition of the charts can be modified in the [values.yaml](https://github.com/EOEPCA/um-login-service/blob/develop/charts/login-service/values.yaml) of the parent chart
 
+### Front Customizations
+
 The front pages of Gluu can also be updated with your own.
 The main flow everyone need to follow for applying customizations will be the following:
 
