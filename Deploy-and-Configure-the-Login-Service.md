@@ -36,33 +36,20 @@ The global values used in the definition of the charts can be modified in the [v
 The front pages of Gluu can also be updated with your own.
 The main flow everyone need to follow for applying customizations will be the following:
 
-#### Generating compressed file:
+#### Editing files:
 
-`tar -czvf customizations.tar.gz ./custom/*`
-
-where the path reffers to a standarized structure for gluu front interpretation that needs to be followed. 
+An example of customization structure can be found in one of our operational repositories. The path reffers to a standarized structure for gluu front interpretation that needs to be followed. 
 *   Gluu’s official doc: https://gluu.org/docs/gluu-server/4.1/operation/custom-design/#oxauth
-*   EOEPCA’s example: https://github.com/EOEPCA/um-login-service/tree/develop/src/oxauth/custom
+*   EOEPCA’s example: https://github.com/EOEPCA/eoepca/tree/develop/system/clusters/creodias/user-management/customizations
 
 #### Creation of kubernetes ConfigMap:
 
-> If Login-Service is not deployed:
+The Login-Service must be running since it will create an emtpy configMap called front-customizations.
+In order to apply the configuration there is a script that will execute all steps needed.
 
-This command will create the ConfigMap In case the login service is not yet deployed:
+It can be found here: https://github.com/EOEPCA/eoepca/blob/develop/system/clusters/creodias/user-management/deploy_customizations.sh
 
-`kubectl create configmap front-customizations --from-file=customizations.tar.gz -o yaml | kubectl replace -f -`
-
-> If Login-Service is already running:
-
-This command will overwrite the current configMap in case the login service is already deployed:
-
-`kubectl create configmap front-customizations --from-file=customizations.tar.gz -o yaml --dry-run | kubectl replace -f -`
-
-In order to apply the changes the deployment of the oxauth container needs to be scaled:
-
-`kubectl scale deployment id4eo-oxauth --replicas 0`
-
-`kubectl scale deployment id4eo-oxauth --replicas 1`
+The script will compress the customizations path into two different files, it will update the ConfigMap that oxauth/oxtrust use with the data generated and it will scale both deployments so the files are processed within the pods.
 
 ### Installation
 
