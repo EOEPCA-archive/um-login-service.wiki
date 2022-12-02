@@ -184,19 +184,19 @@ In order to enable the functionallity there are some steps to follow in Gluu UI:
 
 2- `Configuration`>`Organization Configuration`>`SMTP Server Configuration`:
 
-    `host`
+*    `host`
 
-    `port`
+*    `port`
 
-    `user`
+*    `user`
 
-    `password`
+*    `password`
 
 3- `Configuration`>`Manage Custom Scripts`>`User Registration`:
 
-    `user_registration`: `enable `+ `enable_user=false`
+*    `user_registration`: `enable ` + `enable_user=false`
 
-    `user_confirm_registration`: `enable`
+*    `user_confirm_registration`: `enable`
 
 With this configuration the following features are enabled:
 
