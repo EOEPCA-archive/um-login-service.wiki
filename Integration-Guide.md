@@ -176,13 +176,13 @@ In any case, with or without claims, the token endpoint can issue a 403 Forbidde
 
 In order to enable the functionallity there are some steps to follow in Gluu UI:
 
-1. `Configuration>Organization Configuration>System Configuration`: 
+1. `Configuration`>`Organization Configuration`>`System Configuration`: 
 
 *    `Self-Service Password Reset`: `Enable`
 
 *    `SAML Support`: `Enable`
 
-2- `Configuration>Organization Configuration>SMTP Server Configuration`:
+2- `Configuration`>`Organization Configuration`>`SMTP Server Configuration`:
 
     `host`
 
@@ -192,7 +192,7 @@ In order to enable the functionallity there are some steps to follow in Gluu UI:
 
     `password`
 
-3- `Configuration>Manage Custom Scripts>User Registration`:
+3- `Configuration`>`Manage Custom Scripts`>`User Registration`:
 
     `user_registration`: `enable `+ `enable_user=false`
 
