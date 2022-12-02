@@ -172,4 +172,37 @@ The redirect_uri in this request must be specified on the client configuration. 
 In any case, with or without claims, the token endpoint can issue a 403 Forbidden response indicating that the policies in place forbid access to the resource.
 
 
+## SMTP Configuration
+
+In order to enable the functionallity there are some steps to follow in Gluu UI:
+
+1. `Configuration>Organization Configuration>System Configuration`: 
+
+*    `Self-Service Password Reset`: `Enable`
+
+*    `SAML Support`: `Enable`
+
+2- `Configuration>Organization Configuration>SMTP Server Configuration`:
+
+    `host`
+
+    `port`
+
+    `user`
+
+    `password`
+
+3- `Configuration>Manage Custom Scripts>User Registration`:
+
+    `user_registration`: `enable `+ `enable_user=false`
+
+    `user_confirm_registration`: `enable`
+
+With this configuration the following features are enabled:
+
+Forgot Password Link: When clicking the Forgot Password link in the login it will send to the mail the option to update the password.
+
+User registration mail check: The registration form will send a confirmation mail to the user to activate the account.
+
+
 > ⏭️ Next step: [Token Type Reference](Token-Type-Reference)
