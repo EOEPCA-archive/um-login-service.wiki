@@ -217,6 +217,6 @@ The authentication between platforms is performed by OIDC through the passport s
 `Configuration`>`Manage Authentication`>`Default Authentication Method`:
 *    Enable it for Gluu UI login: `oxTrust authentication mode`: `passport_social`
 
-For more information check the Official Gluu Documentation[https://gluu.org/docs/gluu-server/4.0/authn-guide/inbound-oauth-passport/](https://gluu.org/docs/gluu-server/4.0/authn-guide/inbound-oauth-passport/)
+For more information check the [Official Gluu Documentation](https://gluu.org/docs/gluu-server/4.0/authn-guide/inbound-oauth-passport/)
 
 > ⏭️ Next step: [Token Type Reference](Token-Type-Reference)
