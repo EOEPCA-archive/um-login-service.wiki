@@ -205,4 +205,18 @@ Forgot Password Link: When clicking the Forgot Password link in the login it wil
 User registration mail check: The registration form will send a confirmation mail to the user to activate the account.
 
 
+
+## External IDP Configuration
+
+IDP stands for Identity Provider, a party that offers user authentication as a service. RP stands for Relying Party, an app that outsources its user authentication function to an IDP. A client must be created in the IDP to create a trusted relationship between platforms. In Gluu UI there's actions to be taken to configure this Provider.
+The authentication between platforms is performed by OIDC through the passport service. In order to enable the functionallity there are some steps to follow in Gluu UI:
+
+1. Create/Update Provider in Gluu UI:
+`Passport`>`Providers`: 
+*    Create or Configure existing Providers by adding client credentials from the IDP
+`Configuration`>`Manage Authentication`>`Default Authentication Method`:
+*    Enable it for Gluu UI login: `oxTrust authentication mode`: `passport_social`
+
+For more information check the Official Gluu Documentation[https://gluu.org/docs/gluu-server/4.0/authn-guide/inbound-oauth-passport/](https://gluu.org/docs/gluu-server/4.0/authn-guide/inbound-oauth-passport/)
+
 > ⏭️ Next step: [Token Type Reference](Token-Type-Reference)
