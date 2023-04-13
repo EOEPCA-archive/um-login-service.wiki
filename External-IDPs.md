@@ -20,6 +20,7 @@ Currently, the Login Service supports external authentication with:
 
 This can be performed via the User Profile module, as defined in [Connecting to the User Profile](https://github.com/EOEPCA/um-user-profile/wiki/Connecting-to-the-User-Profile).
 The COIH External Provider must be configured in the host machine in order to connect to the COIH Client, for that there is a environtment variable that specifies coih client id and client secret values. This information can't be public.
+Take into consideration that the lack of content in the field where the client credentials are set in any of the Providers will return an error in the login page when selecting any of this options as login.
 
 The Login Service is heavily dependent on Gluu Server, an Open Source solution provided by Gluu Inc. Instructions on how to connect external Identity Providers can be found in its documentation.
 
